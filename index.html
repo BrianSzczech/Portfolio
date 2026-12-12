@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brian Szczech – Engineering Portfolio</title>
+<meta name="claude:search" content="A one-page engineering portfolio for a computer engineering student, with a welcome banner, career objective, four project summaries, internship experience, resume and written reflections. White pages with a bold yellow accent and a drawn fence line of radio nodes linked to a server. A senior portfolio or personal engineering website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--soft:light-dark(#4a5560,#a9b3bd);--line:light-dark(#dde2e7,#2a3038);--panel:light-dark(#f4f6f8,#171c22);--acc:#ffd84a;--acc-ink:#101418}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0 0 .5em;font-weight:800}
+h2{font-size:clamp(30px,4.5vw,46px)}h3{font-size:22px}
+p{margin:0 0 1em;max-width:70ch}
+a{color:inherit;text-decoration-color:var(--acc);text-decoration-thickness:3px;text-underline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+section{padding:72px 0;border-top:1px solid var(--line)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px 18px;align-items:center;padding-block:12px;overflow-x:auto}
+nav b{margin-right:auto;white-space:nowrap}
+nav a{white-space:nowrap;text-decoration:none;font-weight:600;font-size:15px;padding:6px 2px}
+nav a:hover,nav a:focus-visible{text-decoration:underline;text-decoration-color:var(--acc)}
+</style>
+<nav><div class="wrap">
+<b>Brian Szczech</b>
+<a href="#objective">Objective</a><a href="#projects">Projects</a><a href="#internship">Internship</a><a href="#resume">Resume</a><a href="#reflections">Reflections</a><a href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.hero{padding:56px 0 64px;border:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.hero h1 span{background:var(--acc);color:var(--acc-ink);padding:0 .15em}
+.tag{font-size:19px;color:var(--soft)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:6px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn.p{background:var(--acc);color:var(--acc-ink);border-color:var(--acc)}
+.hero svg{width:100%;height:auto}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}}
+</style>
+<header class="hero"><div class="wrap">
+<div>
+<h1>Hi, I'm Brian. I build systems that <span>keep working</span>.</h1>
+<p class="tag">Computer engineering student at Iowa State University and systems engineering intern at Crystal Group, where we build rugged servers for military and industrial use.</p>
+<div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<svg viewBox="0 0 560 360" role="img" aria-label="Drawing of a barbed wire fence with radio nodes on posts, linked by radio waves to a server">
+<rect x="0" y="0" width="560" height="360" rx="14" fill="var(--panel)"/>
+<path d="M0 300h560" stroke="var(--line)" stroke-width="2"/>
+<g stroke="var(--ink)" stroke-width="5" stroke-linecap="round">
+<path d="M60 300V180M180 300V180M300 300V180"/>
+</g>
+<g stroke="var(--soft)" stroke-width="2.5" fill="none">
+<path d="M40 205H330M40 235H330M40 265H330"/>
+</g>
+<g stroke="var(--soft)" stroke-width="2">
+<path d="M100 200l6 10M100 210l6-10M140 230l6 10M140 240l6-10M220 200l6 10M220 210l6-10M260 260l6 10M260 270l6-10"/>
+</g>
+<g>
+<rect x="44" y="140" width="32" height="40" rx="4" fill="var(--acc)" stroke="var(--ink)" stroke-width="3"/>
+<rect x="164" y="140" width="32" height="40" rx="4" fill="var(--acc)" stroke="var(--ink)" stroke-width="3"/>
+<rect x="284" y="140" width="32" height="40" rx="4" fill="var(--acc)" stroke="var(--ink)" stroke-width="3"/>
+<path d="M60 140v-22M180 140v-22M300 140v-22" stroke="var(--ink)" stroke-width="3"/>
+</g>
+<g fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round" opacity=".75">
+<path d="M80 100q50-40 80 0M200 100q50-40 80 0M320 100q60-50 110-10"/>
+</g>
+<g>
+<rect x="430" y="110" width="96" height="150" rx="8" fill="var(--ink)"/>
+<rect x="442" y="126" width="72" height="20" rx="3" fill="var(--bg)"/>
+<rect x="442" y="156" width="72" height="20" rx="3" fill="var(--bg)"/>
+<rect x="442" y="186" width="72" height="20" rx="3" fill="var(--bg)"/>
+<circle cx="500" cy="136" r="4" fill="var(--acc)"/><circle cx="500" cy="166" r="4" fill="var(--acc)"/><circle cx="500" cy="196" r="4" fill="var(--acc)"/>
+<path d="M440 300h76" stroke="var(--ink)" stroke-width="4"/>
+</g>
+<g font-family="Manrope,sans-serif" font-size="14" font-weight="700" fill="var(--ink)">
+<text x="40" y="330">LoRa fence nodes</text><text x="420" y="330">Server</text>
+</g>
+</svg>
+</div></header>
+
+<style>
+.note{border:2px dashed var(--acc);background:light-dark(#fffbe6,#2a2610);padding:16px 18px;border-radius:8px;max-width:70ch;color:var(--ink)}
+.note b{display:block;margin-bottom:4px}
+</style>
+<section id="objective"><div class="wrap">
+<h2>Career objective</h2>
+<p style="font-size:20px">After I graduate, I plan to take a full-time position at Crystal Group as a systems engineer. Over the next few years, I want to expand my knowledge of networks and system design. I will strive to learn what I can from those experienced in my field.</p>
+</div></section>
+
+<style>
+.proj{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px;padding:40px 0;border-top:1px solid var(--line)}
+.proj:first-of-type{border-top:0;padding-top:8px}
+.proj .k{font-size:14px;font-weight:700;color:var(--soft);margin-bottom:6px}
+aside.glance{background:var(--panel);border-radius:10px;padding:20px 22px;align-self:start}
+aside.glance dt{font-weight:800;font-size:15px;margin-top:12px}
+aside.glance dt:first-child{margin-top:0}
+aside.glance dd{margin:2px 0 0;font-size:15px;color:var(--soft)}
+.ph{border:2px dashed var(--line);border-radius:10px;min-height:180px;display:grid;place-items:center;color:var(--soft);font-size:15px;text-align:center;padding:16px;margin-bottom:16px}
+.links{list-style:none;padding:0;margin:16px 0 0}.links li{margin:8px 0}
+@media(max-width:820px){.proj{grid-template-columns:1fr}}
+</style>
+<section id="projects"><div class="wrap">
+<h2>Projects</h2>
+
+<article class="proj" id="senior-design">
+<div>
+<div class="k">Senior Design · Team project · sdmay27-05</div>
+<h3>Solar-powered fence break detection system</h3>
+<p>The task my team was given for senior design is a fence break detection system. The system is designed to run on solar power and work with a non-electric barbed wire fence. Multiple devices need to communicate with each other and text the farmer if a break is detected. When we were first handed the project, we planned to use time domain reflectometry (TDR) to detect breaks in the fence. However, our calculations showed this was not possible. We decided to pivot to splitting the fence into zones separated by resistors. If the fence breaks, we will be able to detect the change in resistance based on the resistor values we have chosen.</p>
+<p>I am working with five other engineers, four of whom are electrical engineers. With this in mind, I have left the PCB and electrical calculations to them and taken on the coding and communications section of the project. Using my experience with LoRa communication, I am handling the communication between devices. The devices need to be able to send battery levels and break status back and forth. One of the units on the fence will have a SIM card module so that it can alert the farmer.</p>
+<p>While doing research, I learned how TDR works and what applications it is good for. A version of it called optical TDR is used to locate breaks in the fiber optic cables that run along the ocean floor, and regular TDR is used to find faults in copper networking cables.</p>
+<p>This project will help farmers by cutting down the time spent searching for both their livestock and the break. It will also help keep cattle from getting out and onto the road, preventing drivers from possibly crashing into them.</p>
+<h3>Supporting documents</h3>
+<ul class="links">
+<li><a href="https://sdmay27-05.sd.ece.iastate.edu/" target="_blank" rel="noopener">Team project website</a> – our senior design team's site</li>
+<li><a href="docs/Design_Document_V2.pdf" target="_blank" rel="noopener">Design document (PDF)</a> – requirements, TDR analysis, zoned resistor design and testing plan</li>
+</ul>
+</div>
+<div>
+<div class="ph">Add image: zone diagram or block diagram from the design document (pages 18–20)</div>
+<aside class="glance"><dl>
+<dt>My role</dt><dd>Coding and communications: LoRa messaging between units and SIM alerts to the farmer</dd>
+<dt>Skills</dt><dd>LoRa communication, embedded firmware, TDR research, team and client communication</dd>
+<dt>Big picture</dt><dd>Saves farmers time and keeps cattle off the road</dd>
+</dl></aside>
+</div>
+</article>
+
+<article class="proj" id="meshtastic">
+<div>
+<div class="k">Personal project · Solo</div>
+<h3>Meshtastic emergency radios</h3>
+<p>Meshtastic is an open-source communication system that allows text messages to be sent back and forth between radios using long-range radio (LoRa). I built two radios so that I can give them to my family in case of emergencies. They will work if cell towers go down or if the power goes out. As long as they are charged before the event, they can be used.</p>
+<p>I learned about networking and radio signals while working on this project. I was also able to apply my embedded systems knowledge to troubleshoot connection issues. When I first built the radios, I was unable to get them to broadcast, so I went to the Meshtastic Discord channel. I asked others why they were not connecting, and they told me about some settings that needed to be changed. After I changed them, it worked.</p>
+</div>
+<div>
+<figure style="margin:0 0 16px"><img src="docs/meshtastic-radios.png" alt="Two green Heltec LoRa radios with antennas" style="width:100%;border-radius:10px;background:#fff"><figcaption style="font-size:14px;color:var(--soft);margin-top:6px">Heltec LoRa radios, the hardware used for my Meshtastic network (product photo)</figcaption></figure>
+<aside class="glance"><dl>
+<dt>My role</dt><dd>Built and configured both radios</dd>
+<dt>Hardware</dt><dd>Heltec LoRa radios</dd>
+<dt>Skills</dt><dd>LoRa, networking, radio signals, embedded troubleshooting</dd>
+<dt>Resources</dt><dd>Meshtastic Discord community, Meshtastic project docs</dd>
+</dl></aside>
+</div>
+</article>
+
+<article class="proj" id="home-server">
+<div>
+<div class="k">Personal project · Solo</div>
+<h3>Home media server</h3>
+<p>My home media server allows me to store and stream media that I own. I started with music and plan to expand to movies. To build this server, I bought an old Dell OptiPlex mini PC because it is small but has enough power to run the applications I want. I used AI to recommend ways to accomplish this project, and it recommended Ubuntu as the operating system because it is widely known and used. From there, I searched through Discord and Reddit to find recommendations on applications to use. Most of them recommended a media server such as Jellyfin or Plex. They also recommended using Tailscale to connect my devices together so that I don't open my PC up to being hacked.</p>
+<p>I have gained knowledge of networking, along with Docker and Tailscale. In the future, I want to host a Minecraft game server that my friends and I can play on. Currently, I am the only one connected to this server, but in the future I would like to share it with friends so we can build up a library together. We can all share what we have collected and benefit from each other.</p>
+</div>
+<div>
+<div class="ph">Add photo: the server, or a screenshot of your music library</div>
+<aside class="glance"><dl>
+<dt>My role</dt><dd>Solo build: hardware, OS, services and networking</dd>
+<dt>Skills</dt><dd>Ubuntu, Docker, Tailscale VPN, networking</dd>
+<dt>Resources</dt><dd>AI recommendations, Discord, Reddit</dd>
+</dl></aside>
+</div>
+</article>
+
+<article class="proj" id="drive-carrier">
+<div>
+<div class="k">Internship project · Crystal Group</div>
+<h3>Rugged drive carrier</h3>
+<p>This past summer, I helped design a new drive carrier for our servers. The carrier is for a new type of hard drive that will soon be used in servers. These drives will need to survive extreme temperatures, vibration, and shock. Prebuilt drive carriers for these drives are not on the market yet, and even if they were, they would not survive the environments our customers require. My job on the project was to search through datasheets and understand the standards for these new drives. I then relayed the requirements to the mechanical and electrical engineers so they could design for them. Much of what I gained from this project was learning how to communicate with and learn from experienced engineers.</p>
+</div>
+<div>
+<aside class="glance"><dl>
+<dt>My role</dt><dd>Researched drive standards and turned them into requirements for the design engineers</dd>
+<dt>Skills</dt><dd>Datasheet and standards research, cross-team communication</dd>
+<dt>Resources</dt><dd>Manufacturer datasheets, industry standards, mechanical and electrical engineers (details under NDA)</dd>
+</dl></aside>
+</div>
+</article>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:32px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.skills h3{font-size:17px;margin:18px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0}
+.chips li{background:var(--panel);border-radius:999px;padding:6px 12px;font-size:15px}
+.chips.t li:first-child{background:var(--acc);color:var(--acc-ink);font-weight:700}
+</style>
+<section id="internship"><div class="wrap">
+<h2>Internship experience</h2>
+<div class="two">
+<div>
+<div class="k" style="font-size:14px;font-weight:700;color:var(--soft);margin-bottom:6px">Systems Engineering Intern · Crystal Group · Two summers plus part-time during the school year</div>
+<p>Over the last two years, I have worked as a systems engineering intern at Crystal Group. We build rugged servers and systems for military and industrial applications. Due to an NDA, I am unable to disclose too much, but I will share what I can. During my time there, I have learned about system reliability and documentation, and I have helped design new parts for our systems. One of my duties was to perform MTBF (mean time between failures) calculations. Computer systems don't last forever, and customers want to know how long, on average, a system will run before it fails. The reliability of our systems is extremely important because people's lives could be on the line if they fail unexpectedly. In doing these calculations, I have gotten experience in searching through datasheets and in writing technical documents. I also got the chance to work with other engineers to come up with ways to use new drives and ruggedize them for our customers. My work at Crystal Group has led to a full-time offer, which I have accepted and am looking forward to.</p>
+</div>
+<div class="skills">
+<h3>Technical skills</h3>
+<ul class="chips t"><li>MTBF / reliability analysis</li><li>Datasheet research</li><li>Rugged hardware design</li><li>Technical documentation</li></ul>
+<h3>Soft skills</h3>
+<ul class="chips"><li>Working with ME and EE engineers</li><li>Learning from factory workers</li><li>Client confidentiality</li><li>Communication</li></ul>
+<h3>Evaluation</h3>
+<p style="font-size:15px">Full-time offer from Crystal Group, accepted.</p>
+</div>
+</div>
+</div></section>
+
+<section id="resume"><div class="wrap">
+<h2>Resume</h2>
+<p>Experience, education, skills and activities in one page.</p>
+<div class="btns"><a class="btn p" href="docs/Resume.pdf" target="_blank" rel="noopener">Open my resume (PDF)</a></div>
+</div></section>
+
+<style>
+details.r{border-top:1px solid var(--line);padding:6px 0}
+details.r:last-of-type{border-bottom:1px solid var(--line)}
+details.r summary{cursor:pointer;font-weight:800;font-size:22px;padding:16px 0;min-height:44px;list-style-position:outside}
+details.r summary span{display:block;font-size:15px;font-weight:600;color:var(--soft)}
+details.r div{padding:4px 0 20px}
+</style>
+<section id="reflections"><div class="wrap">
+<h2>Reflections</h2>
+
+<details class="r" open>
+<summary>Cumulative reflection<span>My time at Iowa State, my internship and what comes next</span></summary>
+<div>
+<p>My name is Brian Szczech, and I have been a computer engineering major at Iowa State for almost six years. This has allowed me to learn and grow at my own pace. I have gotten plenty of time to learn from others and build communication skills. Outside of the classroom, I had two summers of internship experience. I also got the opportunity to work remotely part-time during the school year, which gave me documentation experience. Most of my real-world knowledge was gained through those internships and my part-time work. I have accepted a full-time offer from the company that I have been working for these last two years.</p>
+<p>That company is Crystal Group. They make rugged servers and computers for military and industrial applications. In my time there, I worked as a systems engineer looking over projects and solving problems. Due to the nature of the work and the clients, I cannot go too in-depth into everything I did, but I can give overviews of some of the things I worked on. During the summers, I spent much of my time doing mean time between failures (MTBF) calculations. These calculations helped me to understand the reliability of hardware components, as well as how the environment that a system is in affects its reliability and survivability.</p>
+<p>I also spent time problem solving for active projects. Some of the problems included how to design a new hard drive carrier for an up-and-coming technology. With the type of clients we had, we couldn't use standard prebuilt systems, as they wouldn't hold up to our standards. Working on this project got me more acquainted with researching and digging through datasheets for new technologies that have not yet become standard. It also gave me the opportunity to expand my experience working with others whose knowledge is different from mine. For example, I spent a large amount of time with mechanical and electrical engineers, learning from experts in their fields about why certain design decisions would be good or bad for our products. I also spent time learning from the factory workers about how we could improve their workflow and ease of construction.</p>
+<p>In my internship and in personal projects, I learned to question what the effects of my work are. The customers who rely on Crystal Group systems need them to be reliable and built tough because people and critical systems depend on them. These systems may be used in many different environments, so I had to gain an understanding of the many different requirements. These systems may also leave the country, so I had to look into legal requirements for other countries. In my senior design project, I am building a fence break detection system to prevent livestock from escaping. This saves our clients time and the stress of worrying about their livestock's safety. If livestock escape, it is not only a problem for the farmer but also possibly for others on the road. If someone hits a cow, it could do serious damage to the cow, the car, and possibly the driver of the vehicle. Before working on these projects, I had never thought these would be problems I would work on. Now when I start a project, I actively think about not only what it needs to do, but what other factors go into the full project.</p>
+<p>I have also spent some time on personal projects. These projects include building a media server and an open-source project called Meshtastic. My motivation for the media server came from wanting to get away from streaming services. I started by hosting my own music server where I can stream music I own to myself. It was the easiest way to get started because MP3 files are easy to buy for the music I like. Part of doing this project was thinking about the ethics of buying media versus pirating it. There are ways to get media for free, but I have decided against that. I also gained experience in networking so that I can access my music library from anywhere, as long as I have an internet connection. This took me the most time to learn and understand. To connect my different devices, I used an application called Tailscale. It allows me to connect my devices to my network through a VPN, so it is harder for me to get hacked.</p>
+<p>For my Meshtastic project, I wanted a way to connect with my parents and aunt in case of a power outage or if the cell service in my area went down, so I searched online for a solution. I found Meshtastic, an open-source project that allows for text messaging over long-range radio (LoRa). This way, if an emergency happens in my hometown, my family can communicate, since they live just over a mile away. I tested the distance, and it worked.</p>
+<p>Looking back, if I were to start college over again, I would try to get my ADHD diagnosis much earlier. The academic accommodations have really helped me. They have allowed me to get more time on my exams, so the stress is a little less and I am able to do better. They have also allowed me to do better in my classes than I originally did. If I could speak to my younger self, I would tell myself to take advantage of the different free resources here on campus. I would also tell myself that at career fairs, even if I didn't want a job, I should ask the people there what they would like to see on my resume and what they would like to see me have in the future.</p>
+<p>Looking to the future, I have accepted an offer from the company I have been interning at. I want to expand my knowledge of how systems work and to solve problems that have not been solved before. I've learned to humble myself and to ask questions of people I believe can help me expand my knowledge. I am looking forward to learning from the experienced engineers at Crystal Group, especially those with knowledge in fields I know nothing about. I also want to learn from the people building our systems. Even though they may not have degrees, they are experts in their particular field, and that knowledge is valuable. I never want to be the smartest person in the room, not because I want others to do the work for me, but because I want to learn from those beside me.</p>
+</div>
+</details>
+
+<details class="r">
+<summary>General education reflection<span>What Russian 375 and Music 304 taught me about engineering</span></summary>
+<div>
+
+<p>My gen eds gave me a different perspective on engineering. When I first got to Iowa State, I didn't understand the point of gen eds, but now I understand they are meant to open my mind to other ideas. It is important to learn about many different things that aren't in engineering.</p>
+<p>One of the gen eds that I took was Russian 375. It covers Russia's history from Gorbachev to today. One of the parts of the class that I liked was the section on Chernobyl. It gave me a better understanding of what can happen when engineering and the real world come together. This part of the class didn't cover much of what caused the explosion, but focused more on the people and politics affected by it. It showed me how engineering shortcuts can lead to large problems and harm people. I loved the parts where people came together to fix a problem. I also liked learning about the few people who still live there and how wonderful they are.</p>
+<p>Another class that I liked was Music 304. This class covers the history of rock and roll. It digs into where and when the roots of rock come from. It shows how jazz, gospel, and blues influenced other genres, and how where the music is from can affect its sound. There is a large difference between the blues of the South and the blues from here in the North. Music has always been a part of my life and is important to me. It is part of why I wanted to build a server to hold and play my music.</p>
+<p>When I work on projects now, I make sure to think not only about how the project works, but also about what its impacts could be and who might be affected.</p>
+</div>
+</details>
+
+<details class="r">
+<summary>Ethics paper<span>Recommissioning nuclear power plants for datacenter energy demand: a deontological case study</span></summary>
+<div>
+<div class="btns" style="margin-top:0"><a class="btn p" href="docs/Ethics_Paper.pdf" target="_blank" rel="noopener">Open my ethics paper (PDF)</a></div>
+</div>
+</details>
+</div></section>
+
+<style>
+footer{background:var(--ink);color:var(--bg);padding:56px 0}
+footer h2{color:var(--bg)}
+footer a{color:var(--bg)}
+footer p{font-size:18px}
+</style>
+<footer id="contact"><div class="wrap">
+<h2>Contact</h2>
+<p><b>Brian Szczech</b><br>Computer Engineering, Iowa State University</p>
+<p>Email: <a href="mailto:bszczech@iastate.edu">bszczech@iastate.edu</a></p>
+</div></footer>
+
+</body>
+</html>
